@@ -1,14 +1,19 @@
 {
-  "name": "final_project_pwebdeveloper",
+  "name": "stone-church-backend",
   "version": "1.0.0",
-  "private": true,
+  "main": "server.js",
   "type": "module",
-  "description": "Root workspace for Stone Church Winnipeg full stack app",
   "scripts": {
-    "dev": "concurrently \"PORT=3001 npm run start --prefix stone-church-app/backend\" \"npm run dev --prefix stone-church-app/frontend\"",
-    "install:all": "npm --prefix stone-church-app/backend install && npm --prefix stone-church-app/frontend install"
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
   },
-  "devDependencies": {
-    "concurrently": "^9.2.1"
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0",
+    "nanoid": "^5.0.6"
   }
 }
+
+

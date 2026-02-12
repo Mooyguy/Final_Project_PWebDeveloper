@@ -1,0 +1,81 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john@example.com",
+    "phone": "123-456-7890"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "phone": "987-654-3210"
+  },
+  {
+    "id": 3,
+    "name": "jane dow",
+    "email": "dbhsdhjkb@gmail.com",
+    "phone": "243545413512327",
+    "createdAt": "2025-12-14T02:31:44.244Z"
+  },
+  {
+    "id": 4,
+    "name": "wale wale",
+    "email": "wale@gmail.com",
+    "phone": "23446464575",
+    "createdAt": "2025-12-14T02:34:01.371Z"
+  },
+  {
+    "id": "5",
+    "name": "adekunle wale ",
+    "email": "wale@gmail.com",
+    "phone": "12322526",
+    "createdAt": "2025-12-16T19:21:31.933Z"
+  },
+  {
+    "id": "6",
+    "name": "Segun ke",
+    "email": "segunik@gmail.com",
+    "phone": "4163904980",
+    "createdAt": "2025-12-16T19:27:46.105Z"
+  },
+  {
+    "id": "7",
+    "name": "batman oarly",
+    "email": "batmnan@gmail.com",
+    "phone": "1234567891",
+    "createdAt": "2025-12-16T19:33:52.046Z"
+  },
+  {
+    "id": 8,
+    "name": "ade ade",
+    "email": "adede@gmail.com",
+    "phone": "43433656554",
+    "message": "fgdsbgsdfb sd ds",
+    "createdAt": "2025-12-16T20:37:14.145Z"
+  },
+  {
+    "id": 9,
+    "name": "James Sawyer",
+    "email": "jamessayer",
+    "phone": "1231425425342",
+    "message": "abkhdvkdjs",
+    "createdAt": "2025-12-18T19:34:40.439Z"
+  },
+  {
+    "id": 10,
+    "name": "james sawyer",
+    "email": "jamessaywer@gmail.com",
+    "phone": "",
+    "message": "",
+    "createdAt": "2025-12-18T19:35:26.114Z"
+  },
+  {
+    "id": 11,
+    "name": "tunde ojo",
+    "email": "tundeojo@gmail.com",
+    "phone": "(+1)431-294-4005",
+    "message": "vjsgDS",
+    "createdAt": "2026-02-12T15:07:05.108Z"
+  }
+]
