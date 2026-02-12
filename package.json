@@ -1,0 +1,14 @@
+{
+  "name": "final_project_pwebdeveloper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Root workspace for Stone Church Winnipeg full stack app",
+  "scripts": {
+    "dev": "concurrently \"PORT=3001 npm run start --prefix stone-church-app/backend\" \"npm run dev --prefix stone-church-app/frontend\"",
+    "install:all": "npm --prefix stone-church-app/backend install && npm --prefix stone-church-app/frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
